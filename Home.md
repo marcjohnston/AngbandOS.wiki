@@ -1,3 +1,7 @@
-This fork of the Cthangband will refactor the code heavily into an object-oriented approach.  No functional changes will be made.  Once the refactoring/reorganization is complete, Cthangband will be more of a framework and much more customizable and expandable with little risk of side effects.  
+This fork of the Cthangband will refactor the code heavily into an object-oriented approach with these goals in mind:
+
+1. No functional changes will be made.
+2. Global variables will be reduced.  This will reduce side-effects, making Cthangband more of a framework and much more customizable and expandable
+
 
 
