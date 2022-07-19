@@ -1,4 +1,4 @@
-The ActivationHandler class was converted into the ICommand interface and all command actions were converted into class objects that implements the ICommand interface.  
+The ActivationHandler class was converted into the ICommand interface and all command actions were converted into class objects that implements the ICommand interface.  The parameters into the ActivationHandler constructor are passed as objects to the command execution.
 
 Since the store also referenced these same commands, the IStoreCommand interface was also added.  This IStoreCommand interface defines the Execute method, but does not pass the Level object because stores cannot interact with items outside of the store.  All command objects that also serve as store commands added the IStoreCommand interface.  During this process, a flaw was exposed where the store needed to pass the current Level object to the command.  This flaw is apparent when the command needs the player to select an object.  The GetItem method requires a Level object to allow the player to select an object from the floor.
 
